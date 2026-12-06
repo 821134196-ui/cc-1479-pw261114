@@ -1,0 +1,1382 @@
+{
+  "meta": {
+    "title": "两相关故障 + 需求高峰 同场回放（seed=1479）",
+    "seed": 1479,
+    "ticks": 56,
+    "dt_seconds": 1.0,
+    "policy_order": [
+      "safe",
+      "uncapped",
+      "oneshot"
+    ],
+    "topology": {
+      "ingresses": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "egresses": [
+        "E1",
+        "E2"
+      ],
+      "links": [
+        {
+          "id": "a1",
+          "endpoints": [
+            "I1",
+            "C1"
+          ],
+          "capacity_gbps": 100.0,
+          "srlg": null
+        },
+        {
+          "id": "a2",
+          "endpoints": [
+            "I2",
+            "C1"
+          ],
+          "capacity_gbps": 100.0,
+          "srlg": null
+        },
+        {
+          "id": "a3",
+          "endpoints": [
+            "I3",
+            "C2"
+          ],
+          "capacity_gbps": 100.0,
+          "srlg": null
+        },
+        {
+          "id": "L1",
+          "endpoints": [
+            "C1",
+            "C3"
+          ],
+          "capacity_gbps": 45.0,
+          "srlg": "rg-duct-7"
+        },
+        {
+          "id": "L2",
+          "endpoints": [
+            "C2",
+            "C3"
+          ],
+          "capacity_gbps": 45.0,
+          "srlg": "rg-duct-7"
+        },
+        {
+          "id": "L3",
+          "endpoints": [
+            "C1",
+            "C2"
+          ],
+          "capacity_gbps": 35.0,
+          "srlg": null
+        },
+        {
+          "id": "L4",
+          "endpoints": [
+            "C3",
+            "E1"
+          ],
+          "capacity_gbps": 50.0,
+          "srlg": null
+        },
+        {
+          "id": "L5",
+          "endpoints": [
+            "C2",
+            "E2"
+          ],
+          "capacity_gbps": 50.0,
+          "srlg": null
+        },
+        {
+          "id": "L6",
+          "endpoints": [
+            "C1",
+            "E2"
+          ],
+          "capacity_gbps": 25.0,
+          "srlg": null
+        }
+      ],
+      "paths": [
+        {
+          "id": "I1-P-E1C3",
+          "ingress": "I1",
+          "egress": "E1",
+          "nodes": [
+            "I1",
+            "C1",
+            "C3",
+            "E1"
+          ],
+          "edges": [
+            "a1",
+            "L1",
+            "L4"
+          ]
+        },
+        {
+          "id": "I1-P-E2C2",
+          "ingress": "I1",
+          "egress": "E2",
+          "nodes": [
+            "I1",
+            "C1",
+            "C2",
+            "E2"
+          ],
+          "edges": [
+            "a1",
+            "L3",
+            "L5"
+          ]
+        },
+        {
+          "id": "I1-P-E2D",
+          "ingress": "I1",
+          "egress": "E2",
+          "nodes": [
+            "I1",
+            "C1",
+            "E2"
+          ],
+          "edges": [
+            "a1",
+            "L6"
+          ]
+        },
+        {
+          "id": "I2-P-E1C3",
+          "ingress": "I2",
+          "egress": "E1",
+          "nodes": [
+            "I2",
+            "C1",
+            "C3",
+            "E1"
+          ],
+          "edges": [
+            "a2",
+            "L1",
+            "L4"
+          ]
+        },
+        {
+          "id": "I2-P-E2C2",
+          "ingress": "I2",
+          "egress": "E2",
+          "nodes": [
+            "I2",
+            "C1",
+            "C2",
+            "E2"
+          ],
+          "edges": [
+            "a2",
+            "L3",
+            "L5"
+          ]
+        },
+        {
+          "id": "I2-P-E2D",
+          "ingress": "I2",
+          "egress": "E2",
+          "nodes": [
+            "I2",
+            "C1",
+            "E2"
+          ],
+          "edges": [
+            "a2",
+            "L6"
+          ]
+        },
+        {
+          "id": "I3-P-E1C3",
+          "ingress": "I3",
+          "egress": "E1",
+          "nodes": [
+            "I3",
+            "C2",
+            "C3",
+            "E1"
+          ],
+          "edges": [
+            "a3",
+            "L2",
+            "L4"
+          ]
+        },
+        {
+          "id": "I3-P-E2D",
+          "ingress": "I3",
+          "egress": "E2",
+          "nodes": [
+            "I3",
+            "C2",
+            "E2"
+          ],
+          "edges": [
+            "a3",
+            "L5"
+          ]
+        },
+        {
+          "id": "I3-P-E2C1",
+          "ingress": "I3",
+          "egress": "E2",
+          "nodes": [
+            "I3",
+            "C2",
+            "C1",
+            "E2"
+          ],
+          "edges": [
+            "a3",
+            "L3",
+            "L6"
+          ]
+        }
+      ]
+    },
+    "demand_steps": [
+      {
+        "tick": 0,
+        "demands": {
+          "I1": 18.0,
+          "I2": 22.0,
+          "I3": 16.0
+        }
+      },
+      {
+        "tick": 24,
+        "demands": {
+          "I1": 26.0,
+          "I2": 30.0,
+          "I3": 22.0
+        }
+      },
+      {
+        "tick": 27,
+        "demands": {
+          "I1": 32.0,
+          "I2": 34.0,
+          "I3": 27.0
+        }
+      },
+      {
+        "tick": 30,
+        "demands": {
+          "I1": 34.0,
+          "I2": 38.0,
+          "I3": 30.0
+        }
+      },
+      {
+        "tick": 39,
+        "demands": {
+          "I1": 26.0,
+          "I2": 30.0,
+          "I3": 22.0
+        }
+      },
+      {
+        "tick": 42,
+        "demands": {
+          "I1": 18.0,
+          "I2": 22.0,
+          "I3": 16.0
+        }
+      }
+    ],
+    "fault_events": [
+      {
+        "tick": 12,
+        "link": "L1",
+        "kind": "correlated-cut",
+        "srlg": "rg-duct-7",
+        "note": "SRLG rg-duct-7：C1-C3 纤芯被挖断（相关故障 1）"
+      },
+      {
+        "tick": 15,
+        "link": "L2",
+        "kind": "correlated-cut",
+        "srlg": "rg-duct-7",
+        "note": "同一管道 rg-duct-7 内 C2-C3 纤芯相继中断（相关故障 2）"
+      }
+    ]
+  },
+  "policies": {
+    "safe": {
+      "label_cn": "safe（目标设计：保守融合＋逐批 ACK＋迁移限幅）",
+      "summary": {
+        "policy": "safe",
+        "excess_volume_gb": 477.614,
+        "peak_excess_gbps": 19.972,
+        "overloaded_link_ticks": 57,
+        "blackhole_excess_volume_gb": 121.758,
+        "offered_volume_gb": 3793.0,
+        "delivered_volume_gb": 3326.651,
+        "delivery_ratio": 0.8771,
+        "max_link_utilization": 1.3994,
+        "excess_by_link_gb": {
+          "a1": 0.0,
+          "a2": 0.0,
+          "a3": 0.0,
+          "L1": 100.036,
+          "L2": 21.723,
+          "L3": 40.856,
+          "L4": 0.0,
+          "L5": 222.709,
+          "L6": 92.291
+        },
+        "peak_load_by_link_gbps": {
+          "a1": 34.0,
+          "a2": 38.0,
+          "a3": 30.0,
+          "L1": 19.415,
+          "L2": 11.043,
+          "L3": 39.972,
+          "L4": 24.749,
+          "L5": 69.972,
+          "L6": 32.902
+        },
+        "dead_link_traffic": {
+          "L1": {
+            "fault_tick": 12,
+            "traffic_ticks": 6,
+            "first_traffic_tick": 12,
+            "last_traffic_tick": 17,
+            "offered_into_dead_gb": 100.036,
+            "note": "SRLG rg-duct-7：C1-C3 纤芯被挖断（相关故障 1）"
+          },
+          "L2": {
+            "fault_tick": 15,
+            "traffic_ticks": 5,
+            "first_traffic_tick": 15,
+            "last_traffic_tick": 19,
+            "offered_into_dead_gb": 21.723,
+            "note": "同一管道 rg-duct-7 内 C2-C3 纤芯相继中断（相关故障 2）"
+          }
+        },
+        "batch_stats": {
+          "batches_sent": 24,
+          "acks_ok": 24,
+          "acks_nack": 0,
+          "retries": 1,
+          "timeouts_giveup": 0,
+          "capped_batches": 3,
+          "cap_bind_batches": 3,
+          "floor_batches": 0,
+          "min_alpha": 0.04512550462236672,
+          "target_recomputes": 16
+        },
+        "cap_events": [
+          {
+            "batch_id": "B0010",
+            "tick": 21,
+            "ingress": "I1",
+            "binding_link": "L6",
+            "binding_reason": "headroom-ceiling",
+            "limit_reason": "headroom-ceiling",
+            "alpha": 0.395904,
+            "alpha_cap": 0.395904,
+            "would_exceed_without_cap": true,
+            "moved_volume_gbps": 7.12628
+          },
+          {
+            "batch_id": "B0013",
+            "tick": 24,
+            "ingress": "I1",
+            "binding_link": "L5",
+            "binding_reason": "headroom-ceiling",
+            "limit_reason": "headroom-ceiling",
+            "alpha": 0.045126,
+            "alpha_cap": 0.045126,
+            "would_exceed_without_cap": true,
+            "moved_volume_gbps": 0.110671
+          },
+          {
+            "batch_id": "B0015",
+            "tick": 27,
+            "ingress": "I1",
+            "binding_link": "L3",
+            "binding_reason": "headroom-ceiling",
+            "limit_reason": "headroom-ceiling",
+            "alpha": 0.285547,
+            "alpha_cap": 0.285547,
+            "would_exceed_without_cap": true,
+            "moved_volume_gbps": 0.373619
+          }
+        ],
+        "episodes_count": 5,
+        "episode_links": [
+          "L1",
+          "L2",
+          "L3",
+          "L5",
+          "L6"
+        ]
+      },
+      "episodes": [
+        {
+          "link": "L1",
+          "start_tick": 12,
+          "end_tick": 17,
+          "peak_tick": 12,
+          "hot_ticks": 6,
+          "peak_excess_gbps": 18.853,
+          "volume_gb": 100.036,
+          "blackhole_volume_gb": 100.036,
+          "cause": "fault-blackhole",
+          "top_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E1C3",
+              "excess_volume_gb": 59.409,
+              "share_pct": 59.4
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E1C3",
+              "excess_volume_gb": 40.627,
+              "share_pct": 40.6
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E1C3",
+              "excess_volume_gb": 59.409,
+              "share_pct": 59.4
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E1C3",
+              "excess_volume_gb": 40.627,
+              "share_pct": 40.6
+            }
+          ]
+        },
+        {
+          "link": "L2",
+          "start_tick": 15,
+          "end_tick": 19,
+          "peak_tick": 19,
+          "hot_ticks": 5,
+          "peak_excess_gbps": 11.043,
+          "volume_gb": 21.723,
+          "blackhole_volume_gb": 21.723,
+          "cause": "fault-blackhole",
+          "top_contributors": [
+            {
+              "ingress": "I3",
+              "path": "I3-P-E1C3",
+              "excess_volume_gb": 21.723,
+              "share_pct": 100.0
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I3",
+              "path": "I3-P-E1C3",
+              "excess_volume_gb": 21.723,
+              "share_pct": 100.0
+            }
+          ]
+        },
+        {
+          "link": "L6",
+          "start_tick": 24,
+          "end_tick": 41,
+          "peak_tick": 35,
+          "hot_ticks": 18,
+          "peak_excess_gbps": 7.902,
+          "volume_gb": 92.291,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2D",
+              "excess_volume_gb": 84.814,
+              "share_pct": 91.9
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2D",
+              "excess_volume_gb": 7.477,
+              "share_pct": 8.1
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2D",
+              "excess_volume_gb": 84.814,
+              "share_pct": 91.9
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2D",
+              "excess_volume_gb": 7.477,
+              "share_pct": 8.1
+            }
+          ]
+        },
+        {
+          "link": "L5",
+          "start_tick": 25,
+          "end_tick": 41,
+          "peak_tick": 33,
+          "hot_ticks": 17,
+          "peak_excess_gbps": 19.972,
+          "volume_gb": 222.709,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 113.547,
+              "share_pct": 51.0
+            },
+            {
+              "ingress": "I3",
+              "path": "I3-P-E2D",
+              "excess_volume_gb": 96.172,
+              "share_pct": 43.2
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 12.99,
+              "share_pct": 5.8
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 113.547,
+              "share_pct": 51.0
+            },
+            {
+              "ingress": "I3",
+              "path": "I3-P-E2D",
+              "excess_volume_gb": 96.172,
+              "share_pct": 43.2
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 12.99,
+              "share_pct": 5.8
+            }
+          ]
+        },
+        {
+          "link": "L3",
+          "start_tick": 28,
+          "end_tick": 38,
+          "peak_tick": 33,
+          "hot_ticks": 11,
+          "peak_excess_gbps": 4.972,
+          "volume_gb": 40.856,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 36.639,
+              "share_pct": 89.7
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 4.217,
+              "share_pct": 10.3
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 36.639,
+              "share_pct": 89.7
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 4.217,
+              "share_pct": 10.3
+            }
+          ]
+        }
+      ],
+      "protocol": {
+        "batches_total": 24,
+        "seq_monotonic_unique": true,
+        "batch_ids_unique": true,
+        "stats": {
+          "batches_sent": 24,
+          "acks_ok": 24,
+          "acks_nack": 0,
+          "retries": 1,
+          "timeouts_giveup": 0,
+          "capped_batches": 3,
+          "cap_bind_batches": 3,
+          "floor_batches": 0,
+          "min_alpha": 0.04512550462236672,
+          "target_recomputes": 16
+        },
+        "dropped_acks": [
+          {
+            "tick": 42,
+            "batch_id": "B0022",
+            "ingress": "I2"
+          }
+        ],
+        "retransmits": [
+          {
+            "tick": 44,
+            "batch_id": "B0022",
+            "ingress": "I2",
+            "retry": 1
+          }
+        ],
+        "duplicate_acks": [
+          {
+            "batch_id": "B0022",
+            "ingress": "I2",
+            "ack_tick": 45,
+            "retries": 1
+          }
+        ],
+        "nacks": [],
+        "timeout_giveups": [],
+        "retry_chains": [
+          {
+            "batch_id": "B0022",
+            "ingress": "I2",
+            "seq": 22,
+            "sent_tick": 42,
+            "final_ack_tick": 45,
+            "retries": 1,
+            "chain": [
+              {
+                "tick": 42,
+                "kind": "batch_sent"
+              },
+              {
+                "tick": 42,
+                "kind": "control_ack_dropped",
+                "note": "脚本化 ACK 丢失，等待超时重传"
+              },
+              {
+                "tick": 44,
+                "kind": "batch_retransmit",
+                "retry": 1
+              },
+              {
+                "tick": 45,
+                "kind": "batch_ack",
+                "duplicate": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "uncapped": {
+      "label_cn": "uncapped（消融：同样逐批 ACK，但关闭迁移上限）",
+      "summary": {
+        "policy": "uncapped",
+        "excess_volume_gb": 489.422,
+        "peak_excess_gbps": 19.972,
+        "overloaded_link_ticks": 60,
+        "blackhole_excess_volume_gb": 121.758,
+        "offered_volume_gb": 3793.0,
+        "delivered_volume_gb": 3315.035,
+        "delivery_ratio": 0.874,
+        "max_link_utilization": 1.4349,
+        "excess_by_link_gb": {
+          "a1": 0.0,
+          "a2": 0.0,
+          "a3": 0.0,
+          "L1": 100.036,
+          "L2": 21.723,
+          "L3": 41.79,
+          "L4": 0.0,
+          "L5": 225.985,
+          "L6": 99.888
+        },
+        "peak_load_by_link_gbps": {
+          "a1": 34.0,
+          "a2": 38.0,
+          "a3": 30.0,
+          "L1": 19.415,
+          "L2": 11.043,
+          "L3": 39.972,
+          "L4": 24.749,
+          "L5": 69.972,
+          "L6": 35.874
+        },
+        "dead_link_traffic": {
+          "L1": {
+            "fault_tick": 12,
+            "traffic_ticks": 6,
+            "first_traffic_tick": 12,
+            "last_traffic_tick": 17,
+            "offered_into_dead_gb": 100.036,
+            "note": "SRLG rg-duct-7：C1-C3 纤芯被挖断（相关故障 1）"
+          },
+          "L2": {
+            "fault_tick": 15,
+            "traffic_ticks": 5,
+            "first_traffic_tick": 15,
+            "last_traffic_tick": 19,
+            "offered_into_dead_gb": 21.723,
+            "note": "同一管道 rg-duct-7 内 C2-C3 纤芯相继中断（相关故障 2）"
+          }
+        },
+        "batch_stats": {
+          "batches_sent": 21,
+          "acks_ok": 21,
+          "acks_nack": 0,
+          "retries": 1,
+          "timeouts_giveup": 0,
+          "capped_batches": 0,
+          "cap_bind_batches": 0,
+          "floor_batches": 0,
+          "min_alpha": 1.0,
+          "target_recomputes": 16
+        },
+        "cap_events": [],
+        "episodes_count": 6,
+        "episode_links": [
+          "L1",
+          "L2",
+          "L3",
+          "L5",
+          "L6"
+        ]
+      },
+      "episodes": [
+        {
+          "link": "L1",
+          "start_tick": 12,
+          "end_tick": 17,
+          "peak_tick": 12,
+          "hot_ticks": 6,
+          "peak_excess_gbps": 18.853,
+          "volume_gb": 100.036,
+          "blackhole_volume_gb": 100.036,
+          "cause": "fault-blackhole",
+          "top_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E1C3",
+              "excess_volume_gb": 59.409,
+              "share_pct": 59.4
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E1C3",
+              "excess_volume_gb": 40.627,
+              "share_pct": 40.6
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E1C3",
+              "excess_volume_gb": 59.409,
+              "share_pct": 59.4
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E1C3",
+              "excess_volume_gb": 40.627,
+              "share_pct": 40.6
+            }
+          ]
+        },
+        {
+          "link": "L2",
+          "start_tick": 15,
+          "end_tick": 19,
+          "peak_tick": 19,
+          "hot_ticks": 5,
+          "peak_excess_gbps": 11.043,
+          "volume_gb": 21.723,
+          "blackhole_volume_gb": 21.723,
+          "cause": "fault-blackhole",
+          "top_contributors": [
+            {
+              "ingress": "I3",
+              "path": "I3-P-E1C3",
+              "excess_volume_gb": 21.723,
+              "share_pct": 100.0
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I3",
+              "path": "I3-P-E1C3",
+              "excess_volume_gb": 21.723,
+              "share_pct": 100.0
+            }
+          ]
+        },
+        {
+          "link": "L6",
+          "start_tick": 21,
+          "end_tick": 21,
+          "peak_tick": 21,
+          "hot_ticks": 1,
+          "peak_excess_gbps": 10.874,
+          "volume_gb": 10.874,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2D",
+              "excess_volume_gb": 5.456,
+              "share_pct": 50.2
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2D",
+              "excess_volume_gb": 5.418,
+              "share_pct": 49.8
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2D",
+              "excess_volume_gb": 5.456,
+              "share_pct": 50.2
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2D",
+              "excess_volume_gb": 5.418,
+              "share_pct": 49.8
+            }
+          ]
+        },
+        {
+          "link": "L5",
+          "start_tick": 24,
+          "end_tick": 41,
+          "peak_tick": 33,
+          "hot_ticks": 18,
+          "peak_excess_gbps": 19.972,
+          "volume_gb": 225.985,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 115.173,
+              "share_pct": 51.0
+            },
+            {
+              "ingress": "I3",
+              "path": "I3-P-E2D",
+              "excess_volume_gb": 97.48,
+              "share_pct": 43.1
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 13.332,
+              "share_pct": 5.9
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 115.173,
+              "share_pct": 51.0
+            },
+            {
+              "ingress": "I3",
+              "path": "I3-P-E2D",
+              "excess_volume_gb": 97.48,
+              "share_pct": 43.1
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 13.332,
+              "share_pct": 5.9
+            }
+          ]
+        },
+        {
+          "link": "L6",
+          "start_tick": 24,
+          "end_tick": 41,
+          "peak_tick": 35,
+          "hot_ticks": 18,
+          "peak_excess_gbps": 7.902,
+          "volume_gb": 89.015,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2D",
+              "excess_volume_gb": 81.77,
+              "share_pct": 91.9
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2D",
+              "excess_volume_gb": 7.245,
+              "share_pct": 8.1
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2D",
+              "excess_volume_gb": 81.77,
+              "share_pct": 91.9
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2D",
+              "excess_volume_gb": 7.245,
+              "share_pct": 8.1
+            }
+          ]
+        },
+        {
+          "link": "L3",
+          "start_tick": 27,
+          "end_tick": 38,
+          "peak_tick": 33,
+          "hot_ticks": 12,
+          "peak_excess_gbps": 4.972,
+          "volume_gb": 41.79,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 37.461,
+              "share_pct": 89.6
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 4.329,
+              "share_pct": 10.4
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 37.461,
+              "share_pct": 89.6
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 4.329,
+              "share_pct": 10.4
+            }
+          ]
+        }
+      ],
+      "protocol": {
+        "batches_total": 21,
+        "seq_monotonic_unique": true,
+        "batch_ids_unique": true,
+        "stats": {
+          "batches_sent": 21,
+          "acks_ok": 21,
+          "acks_nack": 0,
+          "retries": 1,
+          "timeouts_giveup": 0,
+          "capped_batches": 0,
+          "cap_bind_batches": 0,
+          "floor_batches": 0,
+          "min_alpha": 1.0,
+          "target_recomputes": 16
+        },
+        "dropped_acks": [
+          {
+            "tick": 42,
+            "batch_id": "B0019",
+            "ingress": "I2"
+          }
+        ],
+        "retransmits": [
+          {
+            "tick": 44,
+            "batch_id": "B0019",
+            "ingress": "I2",
+            "retry": 1
+          }
+        ],
+        "duplicate_acks": [
+          {
+            "batch_id": "B0019",
+            "ingress": "I2",
+            "ack_tick": 45,
+            "retries": 1
+          }
+        ],
+        "nacks": [],
+        "timeout_giveups": [],
+        "retry_chains": [
+          {
+            "batch_id": "B0019",
+            "ingress": "I2",
+            "seq": 19,
+            "sent_tick": 42,
+            "final_ack_tick": 45,
+            "retries": 1,
+            "chain": [
+              {
+                "tick": 42,
+                "kind": "batch_sent"
+              },
+              {
+                "tick": 42,
+                "kind": "control_ack_dropped",
+                "note": "脚本化 ACK 丢失，等待超时重传"
+              },
+              {
+                "tick": 44,
+                "kind": "batch_retransmit",
+                "retry": 1
+              },
+              {
+                "tick": 45,
+                "kind": "batch_ack",
+                "duplicate": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "oneshot": {
+      "label_cn": "oneshot（朴素对照：只用最新估计，一次性全量重算下发）",
+      "summary": {
+        "policy": "oneshot",
+        "excess_volume_gb": 495.487,
+        "peak_excess_gbps": 19.613,
+        "overloaded_link_ticks": 58,
+        "blackhole_excess_volume_gb": 134.082,
+        "offered_volume_gb": 3793.0,
+        "delivered_volume_gb": 3310.257,
+        "delivery_ratio": 0.8727,
+        "max_link_utilization": 1.3923,
+        "excess_by_link_gb": {
+          "a1": 0.0,
+          "a2": 0.0,
+          "a3": 0.0,
+          "L1": 94.266,
+          "L2": 39.816,
+          "L3": 46.405,
+          "L4": 0.0,
+          "L5": 231.456,
+          "L6": 83.544
+        },
+        "peak_load_by_link_gbps": {
+          "a1": 34.0,
+          "a2": 38.0,
+          "a3": 30.0,
+          "L1": 18.853,
+          "L2": 11.787,
+          "L3": 39.613,
+          "L4": 21.081,
+          "L5": 69.613,
+          "L6": 32.387
+        },
+        "dead_link_traffic": {
+          "L1": {
+            "fault_tick": 12,
+            "traffic_ticks": 5,
+            "first_traffic_tick": 12,
+            "last_traffic_tick": 16,
+            "offered_into_dead_gb": 94.266,
+            "note": "SRLG rg-duct-7：C1-C3 纤芯被挖断（相关故障 1）"
+          },
+          "L2": {
+            "fault_tick": 15,
+            "traffic_ticks": 5,
+            "first_traffic_tick": 15,
+            "last_traffic_tick": 19,
+            "offered_into_dead_gb": 39.816,
+            "note": "同一管道 rg-duct-7 内 C2-C3 纤芯相继中断（相关故障 2）"
+          }
+        },
+        "batch_stats": {
+          "batches_sent": 24,
+          "acks_ok": 23,
+          "acks_nack": 0,
+          "retries": 0,
+          "timeouts_giveup": 0,
+          "capped_batches": 0,
+          "cap_bind_batches": 0,
+          "floor_batches": 0,
+          "min_alpha": 1.0,
+          "target_recomputes": 8
+        },
+        "cap_events": [],
+        "episodes_count": 5,
+        "episode_links": [
+          "L1",
+          "L2",
+          "L3",
+          "L5",
+          "L6"
+        ]
+      },
+      "episodes": [
+        {
+          "link": "L1",
+          "start_tick": 12,
+          "end_tick": 16,
+          "peak_tick": 12,
+          "hot_ticks": 5,
+          "peak_excess_gbps": 18.853,
+          "volume_gb": 94.266,
+          "blackhole_volume_gb": 94.266,
+          "cause": "fault-blackhole",
+          "top_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E1C3",
+              "excess_volume_gb": 60.411,
+              "share_pct": 64.1
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E1C3",
+              "excess_volume_gb": 33.856,
+              "share_pct": 35.9
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E1C3",
+              "excess_volume_gb": 60.411,
+              "share_pct": 64.1
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E1C3",
+              "excess_volume_gb": 33.856,
+              "share_pct": 35.9
+            }
+          ]
+        },
+        {
+          "link": "L2",
+          "start_tick": 15,
+          "end_tick": 19,
+          "peak_tick": 17,
+          "hot_ticks": 5,
+          "peak_excess_gbps": 11.787,
+          "volume_gb": 39.816,
+          "blackhole_volume_gb": 39.816,
+          "cause": "fault-blackhole",
+          "top_contributors": [
+            {
+              "ingress": "I3",
+              "path": "I3-P-E1C3",
+              "excess_volume_gb": 39.816,
+              "share_pct": 100.0
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I3",
+              "path": "I3-P-E1C3",
+              "excess_volume_gb": 39.816,
+              "share_pct": 100.0
+            }
+          ]
+        },
+        {
+          "link": "L5",
+          "start_tick": 24,
+          "end_tick": 41,
+          "peak_tick": 30,
+          "hot_ticks": 18,
+          "peak_excess_gbps": 19.613,
+          "volume_gb": 231.456,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 117.375,
+              "share_pct": 50.7
+            },
+            {
+              "ingress": "I3",
+              "path": "I3-P-E2D",
+              "excess_volume_gb": 99.327,
+              "share_pct": 42.9
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 14.754,
+              "share_pct": 6.4
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 117.375,
+              "share_pct": 50.7
+            },
+            {
+              "ingress": "I3",
+              "path": "I3-P-E2D",
+              "excess_volume_gb": 99.327,
+              "share_pct": 42.9
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 14.754,
+              "share_pct": 6.4
+            }
+          ]
+        },
+        {
+          "link": "L6",
+          "start_tick": 24,
+          "end_tick": 41,
+          "peak_tick": 30,
+          "hot_ticks": 18,
+          "peak_excess_gbps": 7.387,
+          "volume_gb": 83.544,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2D",
+              "excess_volume_gb": 76.663,
+              "share_pct": 91.8
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2D",
+              "excess_volume_gb": 6.881,
+              "share_pct": 8.2
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2D",
+              "excess_volume_gb": 76.663,
+              "share_pct": 91.8
+            },
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2D",
+              "excess_volume_gb": 6.881,
+              "share_pct": 8.2
+            }
+          ]
+        },
+        {
+          "link": "L3",
+          "start_tick": 27,
+          "end_tick": 38,
+          "peak_tick": 30,
+          "hot_ticks": 12,
+          "peak_excess_gbps": 4.613,
+          "volume_gb": 46.405,
+          "blackhole_volume_gb": 0.0,
+          "cause": "capacity-overload",
+          "top_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 41.242,
+              "share_pct": 88.9
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 5.162,
+              "share_pct": 11.1
+            }
+          ],
+          "all_contributors": [
+            {
+              "ingress": "I2",
+              "path": "I2-P-E2C2",
+              "excess_volume_gb": 41.242,
+              "share_pct": 88.9
+            },
+            {
+              "ingress": "I1",
+              "path": "I1-P-E2C2",
+              "excess_volume_gb": 5.162,
+              "share_pct": 11.1
+            }
+          ]
+        }
+      ],
+      "protocol": {
+        "batches_total": 24,
+        "seq_monotonic_unique": true,
+        "batch_ids_unique": true,
+        "stats": {
+          "batches_sent": 24,
+          "acks_ok": 23,
+          "acks_nack": 0,
+          "retries": 0,
+          "timeouts_giveup": 0,
+          "capped_batches": 0,
+          "cap_bind_batches": 0,
+          "floor_batches": 0,
+          "min_alpha": 1.0,
+          "target_recomputes": 8
+        },
+        "dropped_acks": [
+          {
+            "tick": 42,
+            "batch_id": "B0023",
+            "ingress": "I2"
+          }
+        ],
+        "retransmits": [],
+        "duplicate_acks": [],
+        "nacks": [],
+        "timeout_giveups": [],
+        "retry_chains": []
+      }
+    }
+  }
+}

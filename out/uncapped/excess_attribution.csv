@@ -1,0 +1,13 @@
+link,window,cause,ingress,path,excess_volume_gb,share_pct
+L1,12-17,fault-blackhole,I1,I1-P-E1C3,59.409,59.4
+L1,12-17,fault-blackhole,I2,I2-P-E1C3,40.627,40.6
+L2,15-19,fault-blackhole,I3,I3-P-E1C3,21.723,100.0
+L6,21-21,capacity-overload,I1,I1-P-E2D,5.456,50.2
+L6,21-21,capacity-overload,I2,I2-P-E2D,5.418,49.8
+L5,24-41,capacity-overload,I2,I2-P-E2C2,115.173,51.0
+L5,24-41,capacity-overload,I3,I3-P-E2D,97.48,43.1
+L5,24-41,capacity-overload,I1,I1-P-E2C2,13.332,5.9
+L6,24-41,capacity-overload,I1,I1-P-E2D,81.77,91.9
+L6,24-41,capacity-overload,I2,I2-P-E2D,7.245,8.1
+L3,27-38,capacity-overload,I2,I2-P-E2C2,37.461,89.6
+L3,27-38,capacity-overload,I1,I1-P-E2C2,4.329,10.4

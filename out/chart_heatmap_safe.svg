@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" text-rendering="geometricPrecision">
+<title>safe 策略逐链路超额热力图</title>
+<desc>9 条链路在 56 个 tick 上的超额速率，蓝色越深超额越大；标注两次相关故障与需求高峰窗口。</desc>
+<rect x="0" y="0" width="1000" height="330" fill="#fcfcfb"/>
+<text x="24.0" y="25.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="700" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">图1  safe 策略：逐链路超额热力图（单位 Gbps，颜色越深超额越大）</text>
+<text x="24.0" y="42.0" font-size="11" fill="#898781" text-anchor="start" font-weight="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">同场回放 seed=1479，T=56 tick（1 tick=1 s）；红色虚线为 SRLG rg-duct-7 两次相关断链，金色带为需求高峰窗口</text>
+<rect x="474.9" y="62.0" width="299.9" height="174.5" fill="#eda100" opacity="0.10"/>
+<text x="24.0" y="79.2" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">a1（100）</text>
+<rect x="96.00" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=0：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="111.79" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=1：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="127.57" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=2：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="143.36" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=3：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="159.14" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=4：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="174.93" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=5：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="190.71" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=6：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="206.50" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=7：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="222.29" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=8：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="238.07" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=9：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="253.86" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=10：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="269.64" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=11：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="285.43" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=12：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="301.21" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=13：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="317.00" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=14：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="332.79" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=15：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="348.57" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=16：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="364.36" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=17：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="380.14" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=18：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="395.93" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=19：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="411.71" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=20：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="427.50" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=21：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="443.29" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=22：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="459.07" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=23：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="474.86" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=24：负载 26.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="490.64" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=25：负载 26.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="506.43" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=26：负载 26.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="522.21" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=27：负载 32.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="538.00" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=28：负载 32.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="553.79" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=29：负载 32.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="569.57" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=30：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="585.36" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=31：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="601.14" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=32：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="616.93" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=33：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="632.71" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=34：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="648.50" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=35：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="664.29" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=36：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="680.07" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=37：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="695.86" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=38：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="711.64" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=39：负载 26.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="727.43" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=40：负载 26.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="743.21" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=41：负载 26.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="759.00" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=42：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="774.79" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=43：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="790.57" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=44：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="806.36" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=45：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="822.14" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=46：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="837.93" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=47：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="853.71" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=48：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="869.50" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=49：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="885.29" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=50：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="901.07" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=51：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="916.86" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=52：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="932.64" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=53：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="948.43" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=54：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="964.21" y="66.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a1 t=55：负载 18.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<text x="24.0" y="97.8" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">a2（100）</text>
+<rect x="96.00" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=0：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="111.79" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=1：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="127.57" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=2：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="143.36" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=3：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="159.14" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=4：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="174.93" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=5：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="190.71" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=6：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="206.50" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=7：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="222.29" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=8：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="238.07" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=9：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="253.86" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=10：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="269.64" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=11：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="285.43" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=12：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="301.21" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=13：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="317.00" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=14：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="332.79" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=15：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="348.57" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=16：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="364.36" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=17：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="380.14" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=18：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="395.93" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=19：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="411.71" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=20：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="427.50" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=21：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="443.29" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=22：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="459.07" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=23：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="474.86" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=24：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="490.64" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=25：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="506.43" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=26：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="522.21" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=27：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="538.00" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=28：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="553.79" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=29：负载 34.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="569.57" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=30：负载 38.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="585.36" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=31：负载 38.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="601.14" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=32：负载 38.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="616.93" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=33：负载 38.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="632.71" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=34：负载 38.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="648.50" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=35：负载 38.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="664.29" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=36：负载 38.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="680.07" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=37：负载 38.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="695.86" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=38：负载 38.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="711.64" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=39：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="727.43" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=40：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="743.21" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=41：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="759.00" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=42：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="774.79" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=43：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="790.57" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=44：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="806.36" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=45：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="822.14" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=46：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="837.93" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=47：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="853.71" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=48：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="869.50" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=49：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="885.29" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=50：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="901.07" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=51：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="916.86" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=52：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="932.64" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=53：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="948.43" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=54：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="964.21" y="84.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a2 t=55：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<text x="24.0" y="116.2" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">a3（100）</text>
+<rect x="96.00" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=0：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="111.79" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=1：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="127.57" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=2：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="143.36" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=3：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="159.14" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=4：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="174.93" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=5：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="190.71" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=6：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="206.50" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=7：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="222.29" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=8：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="238.07" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=9：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="253.86" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=10：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="269.64" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=11：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="285.43" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=12：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="301.21" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=13：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="317.00" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=14：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="332.79" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=15：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="348.57" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=16：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="364.36" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=17：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="380.14" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=18：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="395.93" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=19：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="411.71" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=20：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="427.50" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=21：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="443.29" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=22：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="459.07" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=23：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="474.86" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=24：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="490.64" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=25：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="506.43" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=26：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="522.21" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=27：负载 27.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="538.00" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=28：负载 27.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="553.79" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=29：负载 27.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="569.57" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=30：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="585.36" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=31：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="601.14" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=32：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="616.93" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=33：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="632.71" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=34：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="648.50" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=35：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="664.29" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=36：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="680.07" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=37：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="695.86" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=38：负载 30.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="711.64" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=39：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="727.43" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=40：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="743.21" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=41：负载 22.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="759.00" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=42：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="774.79" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=43：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="790.57" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=44：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="806.36" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=45：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="822.14" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=46：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="837.93" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=47：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="853.71" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=48：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="869.50" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=49：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="885.29" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=50：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="901.07" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=51：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="916.86" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=52：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="932.64" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=53：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="948.43" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=54：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="964.21" y="103.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>a3 t=55：负载 16.00 Gbps，实际容量 100，超额 0.00 Gbps</title></rect>
+<rect x="24" y="126.8" width="8" height="8" rx="2" fill="#e87ba4"/>
+<text x="40.0" y="134.8" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">L1（45）</text>
+<rect x="96.00" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=0：负载 19.42 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="111.79" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=1：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="127.57" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=2：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="143.36" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=3：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="159.14" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=4：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="174.93" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=5：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="190.71" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=6：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="206.50" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=7：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="222.29" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=8：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="238.07" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=9：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="253.86" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=10：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="269.64" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=11：负载 18.85 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="285.43" y="121.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=12：负载 18.85 Gbps，实际容量 0，超额 18.85 Gbps</title></rect>
+<rect x="301.21" y="121.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=13：负载 18.85 Gbps，实际容量 0，超额 18.85 Gbps</title></rect>
+<rect x="317.00" y="121.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=14：负载 18.85 Gbps，实际容量 0，超额 18.85 Gbps</title></rect>
+<rect x="332.79" y="121.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=15：负载 18.35 Gbps，实际容量 0，超额 18.35 Gbps</title></rect>
+<rect x="348.57" y="121.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=16：负载 18.35 Gbps，实际容量 0，超额 18.35 Gbps</title></rect>
+<rect x="364.36" y="121.5" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=17：负载 6.77 Gbps，实际容量 0，超额 6.77 Gbps</title></rect>
+<rect x="380.14" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=18：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="395.93" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=19：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="411.71" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=20：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="427.50" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=21：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="443.29" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=22：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="459.07" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=23：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="474.86" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=24：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="490.64" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=25：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="506.43" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=26：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="522.21" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=27：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="538.00" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=28：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="553.79" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=29：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="569.57" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=30：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="585.36" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=31：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="601.14" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=32：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="616.93" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=33：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="632.71" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=34：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="648.50" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=35：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="664.29" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=36：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="680.07" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=37：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="695.86" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=38：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="711.64" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=39：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="727.43" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=40：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="743.21" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=41：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="759.00" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=42：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="774.79" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=43：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="790.57" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=44：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="806.36" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=45：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="822.14" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=46：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="837.93" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=47：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="853.71" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=48：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="869.50" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=49：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="885.29" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=50：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="901.07" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=51：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="916.86" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=52：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="932.64" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=53：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="948.43" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=54：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="964.21" y="121.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L1 t=55：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="24" y="145.2" width="8" height="8" rx="2" fill="#eda100"/>
+<text x="40.0" y="153.2" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">L2（45）</text>
+<rect x="96.00" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=0：负载 5.33 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="111.79" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=1：负载 5.33 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="127.57" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=2：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="143.36" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=3：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="159.14" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=4：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="174.93" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=5：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="190.71" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=6：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="206.50" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=7：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="222.29" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=8：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="238.07" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=9：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="253.86" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=10：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="269.64" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=11：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="285.43" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=12：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="301.21" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=13：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="317.00" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=14：负载 2.23 Gbps，实际容量 45，超额 0.00 Gbps</title></rect>
+<rect x="332.79" y="140.0" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=15：负载 2.23 Gbps，实际容量 0，超额 2.23 Gbps</title></rect>
+<rect x="348.57" y="140.0" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=16：负载 2.82 Gbps，实际容量 0，超额 2.82 Gbps</title></rect>
+<rect x="364.36" y="140.0" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=17：负载 2.82 Gbps，实际容量 0，超额 2.82 Gbps</title></rect>
+<rect x="380.14" y="140.0" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=18：负载 2.82 Gbps，实际容量 0，超额 2.82 Gbps</title></rect>
+<rect x="395.93" y="140.0" width="15.94" height="17.3" fill="#3987e5" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=19：负载 11.04 Gbps，实际容量 0，超额 11.04 Gbps</title></rect>
+<rect x="411.71" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=20：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="427.50" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=21：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="443.29" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=22：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="459.07" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=23：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="474.86" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=24：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="490.64" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=25：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="506.43" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=26：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="522.21" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=27：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="538.00" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=28：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="553.79" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=29：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="569.57" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=30：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="585.36" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=31：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="601.14" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=32：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="616.93" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=33：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="632.71" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=34：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="648.50" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=35：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="664.29" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=36：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="680.07" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=37：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="695.86" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=38：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="711.64" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=39：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="727.43" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=40：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="743.21" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=41：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="759.00" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=42：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="774.79" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=43：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="790.57" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=44：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="806.36" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=45：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="822.14" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=46：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="837.93" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=47：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="853.71" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=48：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="869.50" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=49：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="885.29" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=50：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="901.07" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=51：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="916.86" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=52：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="932.64" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=53：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="948.43" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=54：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="964.21" y="140.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L2 t=55：负载 0.00 Gbps，实际容量 0，超额 0.00 Gbps</title></rect>
+<rect x="24" y="163.8" width="8" height="8" rx="2" fill="#1baf7a"/>
+<text x="40.0" y="171.8" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">L3（35）</text>
+<rect x="96.00" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=0：负载 14.65 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="111.79" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=1：负载 15.39 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="127.57" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=2：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="143.36" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=3：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="159.14" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=4：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="174.93" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=5：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="190.71" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=6：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="206.50" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=7：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="222.29" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=8：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="238.07" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=9：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="253.86" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=10：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="269.64" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=11：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="285.43" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=12：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="301.21" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=13：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="317.00" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=14：负载 10.06 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="332.79" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=15：负载 10.37 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="348.57" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=16：负载 10.37 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="364.36" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=17：负载 26.07 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="380.14" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=18：负载 22.13 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="395.93" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=19：负载 22.13 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="411.71" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=20：负载 22.13 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="427.50" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=21：负载 15.00 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="443.29" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=22：负载 31.33 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="459.07" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=23：负载 20.45 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="474.86" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=24：负载 28.00 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="490.64" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=25：负载 30.34 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="506.43" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=26：负载 30.34 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="522.21" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=27：负载 35.00 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="538.00" y="158.5" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=28：负载 35.93 Gbps，实际容量 35，超额 0.93 Gbps</title></rect>
+<rect x="553.79" y="158.5" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=29：负载 35.93 Gbps，实际容量 35，超额 0.93 Gbps</title></rect>
+<rect x="569.57" y="158.5" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=30：负载 39.22 Gbps，实际容量 35，超额 4.22 Gbps</title></rect>
+<rect x="585.36" y="158.5" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=31：负载 39.22 Gbps，实际容量 35，超额 4.22 Gbps</title></rect>
+<rect x="601.14" y="158.5" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=32：负载 39.22 Gbps，实际容量 35，超额 4.22 Gbps</title></rect>
+<rect x="616.93" y="158.5" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=33：负载 39.97 Gbps，实际容量 35，超额 4.97 Gbps</title></rect>
+<rect x="632.71" y="158.5" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=34：负载 39.97 Gbps，实际容量 35，超额 4.97 Gbps</title></rect>
+<rect x="648.50" y="158.5" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=35：负载 39.10 Gbps，实际容量 35，超额 4.10 Gbps</title></rect>
+<rect x="664.29" y="158.5" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=36：负载 39.10 Gbps，实际容量 35，超额 4.10 Gbps</title></rect>
+<rect x="680.07" y="158.5" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=37：负载 39.10 Gbps，实际容量 35，超额 4.10 Gbps</title></rect>
+<rect x="695.86" y="158.5" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=38：负载 39.10 Gbps，实际容量 35，超额 4.10 Gbps</title></rect>
+<rect x="711.64" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=39：负载 30.77 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="727.43" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=40：负载 30.00 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="743.21" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=41：负载 29.40 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="759.00" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=42：负载 20.61 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="774.79" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=43：负载 20.61 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="790.57" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=44：负载 20.61 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="806.36" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=45：负载 20.03 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="822.14" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=46：负载 20.03 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="837.93" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=47：负载 20.03 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="853.71" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=48：负载 20.40 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="869.50" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=49：负载 20.40 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="885.29" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=50：负载 20.40 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="901.07" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=51：负载 20.40 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="916.86" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=52：负载 20.40 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="932.64" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=53：负载 20.40 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="948.43" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=54：负载 20.40 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<rect x="964.21" y="158.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L3 t=55：负载 20.40 Gbps，实际容量 35，超额 0.00 Gbps</title></rect>
+<text x="24.0" y="190.2" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">L4（50）</text>
+<rect x="96.00" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=0：负载 24.75 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="111.79" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=1：负载 24.19 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="127.57" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=2：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="143.36" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=3：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="159.14" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=4：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="174.93" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=5：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="190.71" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=6：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="206.50" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=7：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="222.29" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=8：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="238.07" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=9：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="253.86" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=10：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="269.64" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=11：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="285.43" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=12：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="301.21" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=13：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="317.00" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=14：负载 21.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="332.79" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=15：负载 20.58 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="348.57" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=16：负载 21.17 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="364.36" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=17：负载 9.59 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="380.14" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=18：负载 2.82 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="395.93" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=19：负载 11.04 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="411.71" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=20：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="427.50" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=21：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="443.29" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=22：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="459.07" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=23：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="474.86" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=24：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="490.64" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=25：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="506.43" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=26：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="522.21" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=27：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="538.00" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=28：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="553.79" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=29：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="569.57" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=30：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="585.36" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=31：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="601.14" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=32：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="616.93" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=33：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="632.71" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=34：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="648.50" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=35：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="664.29" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=36：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="680.07" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=37：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="695.86" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=38：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="711.64" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=39：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="727.43" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=40：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="743.21" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=41：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="759.00" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=42：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="774.79" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=43：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="790.57" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=44：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="806.36" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=45：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="822.14" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=46：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="837.93" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=47：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="853.71" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=48：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="869.50" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=49：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="885.29" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=50：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="901.07" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=51：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="916.86" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=52：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="932.64" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=53：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="948.43" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=54：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="964.21" y="177.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L4 t=55：负载 0.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="24" y="200.8" width="8" height="8" rx="2" fill="#2a78d6"/>
+<text x="40.0" y="208.8" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">L5（50）</text>
+<rect x="96.00" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=0：负载 14.65 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="111.79" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=1：负载 15.39 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="127.57" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=2：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="143.36" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=3：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="159.14" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=4：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="174.93" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=5：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="190.71" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=6：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="206.50" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=7：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="222.29" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=8：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="238.07" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=9：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="253.86" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=10：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="269.64" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=11：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="285.43" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=12：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="301.21" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=13：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="317.00" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=14：负载 23.83 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="332.79" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=15：负载 24.15 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="348.57" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=16：负载 23.56 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="364.36" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=17：负载 39.25 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="380.14" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=18：负载 35.31 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="395.93" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=19：负载 27.08 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="411.71" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=20：负载 38.13 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="427.50" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=21：负载 31.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="443.29" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=22：负载 47.33 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="459.07" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=23：负载 36.45 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="474.86" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=24：负载 50.00 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="490.64" y="195.5" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=25：负载 52.34 Gbps，实际容量 50，超额 2.34 Gbps</title></rect>
+<rect x="506.43" y="195.5" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=26：负载 52.34 Gbps，实际容量 50，超额 2.34 Gbps</title></rect>
+<rect x="522.21" y="195.5" width="15.94" height="17.3" fill="#256abf" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=27：负载 62.00 Gbps，实际容量 50，超额 12.00 Gbps</title></rect>
+<rect x="538.00" y="195.5" width="15.94" height="17.3" fill="#256abf" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=28：负载 62.93 Gbps，实际容量 50，超额 12.93 Gbps</title></rect>
+<rect x="553.79" y="195.5" width="15.94" height="17.3" fill="#256abf" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=29：负载 62.93 Gbps，实际容量 50，超额 12.93 Gbps</title></rect>
+<rect x="569.57" y="195.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=30：负载 69.22 Gbps，实际容量 50，超额 19.22 Gbps</title></rect>
+<rect x="585.36" y="195.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=31：负载 69.22 Gbps，实际容量 50，超额 19.22 Gbps</title></rect>
+<rect x="601.14" y="195.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=32：负载 69.22 Gbps，实际容量 50，超额 19.22 Gbps</title></rect>
+<rect x="616.93" y="195.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=33：负载 69.97 Gbps，实际容量 50，超额 19.97 Gbps</title></rect>
+<rect x="632.71" y="195.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=34：负载 69.97 Gbps，实际容量 50，超额 19.97 Gbps</title></rect>
+<rect x="648.50" y="195.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=35：负载 69.10 Gbps，实际容量 50，超额 19.10 Gbps</title></rect>
+<rect x="664.29" y="195.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=36：负载 69.10 Gbps，实际容量 50，超额 19.10 Gbps</title></rect>
+<rect x="680.07" y="195.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=37：负载 69.10 Gbps，实际容量 50，超额 19.10 Gbps</title></rect>
+<rect x="695.86" y="195.5" width="15.94" height="17.3" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=38：负载 69.10 Gbps，实际容量 50，超额 19.10 Gbps</title></rect>
+<rect x="711.64" y="195.5" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=39：负载 52.77 Gbps，实际容量 50，超额 2.77 Gbps</title></rect>
+<rect x="727.43" y="195.5" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=40：负载 52.00 Gbps，实际容量 50，超额 2.00 Gbps</title></rect>
+<rect x="743.21" y="195.5" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=41：负载 51.40 Gbps，实际容量 50，超额 1.40 Gbps</title></rect>
+<rect x="759.00" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=42：负载 36.61 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="774.79" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=43：负载 36.61 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="790.57" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=44：负载 36.61 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="806.36" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=45：负载 36.03 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="822.14" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=46：负载 36.03 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="837.93" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=47：负载 36.03 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="853.71" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=48：负载 36.40 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="869.50" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=49：负载 36.40 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="885.29" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=50：负载 36.40 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="901.07" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=51：负载 36.40 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="916.86" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=52：负载 36.40 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="932.64" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=53：负载 36.40 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="948.43" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=54：负载 36.40 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="964.21" y="195.5" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L5 t=55：负载 36.40 Gbps，实际容量 50，超额 0.00 Gbps</title></rect>
+<rect x="24" y="219.2" width="8" height="8" rx="2" fill="#eb6834"/>
+<text x="40.0" y="227.2" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">L6（25）</text>
+<rect x="96.00" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=0：负载 16.60 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="111.79" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=1：负载 16.42 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="127.57" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=2：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="143.36" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=3：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="159.14" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=4：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="174.93" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=5：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="190.71" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=6：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="206.50" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=7：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="222.29" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=8：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="238.07" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=9：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="253.86" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=10：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="269.64" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=11：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="285.43" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=12：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="301.21" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=13：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="317.00" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=14：负载 11.09 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="332.79" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=15：负载 11.27 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="348.57" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=16：负载 11.27 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="364.36" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=17：负载 7.16 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="380.14" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=18：负载 17.87 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="395.93" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=19：负载 17.87 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="411.71" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=20：负载 17.87 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="427.50" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=21：负载 25.00 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="443.29" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=22：负载 8.67 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="459.07" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=23：负载 19.55 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="474.86" y="214.0" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=24：负载 28.00 Gbps，实际容量 25，超额 3.00 Gbps</title></rect>
+<rect x="490.64" y="214.0" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=25：负载 25.66 Gbps，实际容量 25，超额 0.66 Gbps</title></rect>
+<rect x="506.43" y="214.0" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=26：负载 25.66 Gbps，实际容量 25，超额 0.66 Gbps</title></rect>
+<rect x="522.21" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=27：负载 31.00 Gbps，实际容量 25，超额 6.00 Gbps</title></rect>
+<rect x="538.00" y="214.0" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=28：负载 30.07 Gbps，实际容量 25，超额 5.07 Gbps</title></rect>
+<rect x="553.79" y="214.0" width="15.94" height="17.3" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=29：负载 30.07 Gbps，实际容量 25，超额 5.07 Gbps</title></rect>
+<rect x="569.57" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=30：负载 32.78 Gbps，实际容量 25，超额 7.78 Gbps</title></rect>
+<rect x="585.36" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=31：负载 32.78 Gbps，实际容量 25，超额 7.78 Gbps</title></rect>
+<rect x="601.14" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=32：负载 32.78 Gbps，实际容量 25，超额 7.78 Gbps</title></rect>
+<rect x="616.93" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=33：负载 32.03 Gbps，实际容量 25，超额 7.03 Gbps</title></rect>
+<rect x="632.71" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=34：负载 32.03 Gbps，实际容量 25，超额 7.03 Gbps</title></rect>
+<rect x="648.50" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=35：负载 32.90 Gbps，实际容量 25，超额 7.90 Gbps</title></rect>
+<rect x="664.29" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=36：负载 32.90 Gbps，实际容量 25，超额 7.90 Gbps</title></rect>
+<rect x="680.07" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=37：负载 32.90 Gbps，实际容量 25，超额 7.90 Gbps</title></rect>
+<rect x="695.86" y="214.0" width="15.94" height="17.3" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=38：负载 32.90 Gbps，实际容量 25，超额 7.90 Gbps</title></rect>
+<rect x="711.64" y="214.0" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=39：负载 25.23 Gbps，实际容量 25，超额 0.23 Gbps</title></rect>
+<rect x="727.43" y="214.0" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=40：负载 26.00 Gbps，实际容量 25，超额 1.00 Gbps</title></rect>
+<rect x="743.21" y="214.0" width="15.94" height="17.3" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=41：负载 26.60 Gbps，实际容量 25，超额 1.60 Gbps</title></rect>
+<rect x="759.00" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=42：负载 19.39 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="774.79" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=43：负载 19.39 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="790.57" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=44：负载 19.39 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="806.36" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=45：负载 19.97 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="822.14" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=46：负载 19.97 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="837.93" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=47：负载 19.97 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="853.71" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=48：负载 19.60 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="869.50" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=49：负载 19.60 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="885.29" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=50：负载 19.60 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="901.07" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=51：负载 19.60 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="916.86" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=52：负载 19.60 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="932.64" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=53：负载 19.60 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="948.43" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=54：负载 19.60 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<rect x="964.21" y="214.0" width="15.94" height="17.3" fill="#f2f4f8" stroke="#fcfcfb" stroke-width="0.5"><title>L6 t=55：负载 19.60 Gbps，实际容量 25，超额 0.00 Gbps</title></rect>
+<line x1="285.4" y1="60" x2="285.4" y2="234.5" stroke="#d03b3b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="288.4" y="56.0" font-size="10.5" fill="#d03b3b" text-anchor="start" font-weight="700" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">L1 断 t12</text>
+<line x1="332.8" y1="60" x2="332.8" y2="234.5" stroke="#d03b3b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="335.8" y="56.0" font-size="10.5" fill="#d03b3b" text-anchor="start" font-weight="700" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">L2 断 t15</text>
+<line x1="474.9" y1="270.5" x2="774.8" y2="270.5" stroke="#eda100" stroke-width="2"/>
+<line x1="474.9" y1="266.5" x2="474.9" y2="274.5" stroke="#eda100" stroke-width="2"/>
+<line x1="774.8" y1="266.5" x2="774.8" y2="274.5" stroke="#eda100" stroke-width="2"/>
+<text x="624.8" y="285.5" font-size="11" fill="#52514e" text-anchor="middle" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">需求高峰 t24–42（平台 t30–38：I1+I2+I3=102 Gbps）</text>
+<line x1="96.0" y1="234.5" x2="96.0" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="96.0" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">0</text>
+<line x1="159.1" y1="234.5" x2="159.1" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="159.1" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">4</text>
+<line x1="222.3" y1="234.5" x2="222.3" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="222.3" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">8</text>
+<line x1="285.4" y1="234.5" x2="285.4" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="285.4" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">12</text>
+<line x1="348.6" y1="234.5" x2="348.6" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="348.6" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">16</text>
+<line x1="411.7" y1="234.5" x2="411.7" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="411.7" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">20</text>
+<line x1="474.9" y1="234.5" x2="474.9" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="474.9" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">24</text>
+<line x1="538.0" y1="234.5" x2="538.0" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="538.0" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">28</text>
+<line x1="601.1" y1="234.5" x2="601.1" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="601.1" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">32</text>
+<line x1="664.3" y1="234.5" x2="664.3" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="664.3" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">36</text>
+<line x1="727.4" y1="234.5" x2="727.4" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="727.4" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">40</text>
+<line x1="790.6" y1="234.5" x2="790.6" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="790.6" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">44</text>
+<line x1="853.7" y1="234.5" x2="853.7" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="853.7" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">48</text>
+<line x1="916.9" y1="234.5" x2="916.9" y2="237.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="916.9" y="250.5" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">52</text>
+<text x="96.0" y="308.0" font-size="10" fill="#898781" text-anchor="start" font-weight="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">超额 0</text>
+<rect x="140" y="300" width="22" height="10" fill="#cde2fb" stroke="#fcfcfb" stroke-width="0.5"/>
+<rect x="162" y="300" width="22" height="10" fill="#9ec5f4" stroke="#fcfcfb" stroke-width="0.5"/>
+<rect x="184" y="300" width="22" height="10" fill="#6da7ec" stroke="#fcfcfb" stroke-width="0.5"/>
+<rect x="206" y="300" width="22" height="10" fill="#3987e5" stroke="#fcfcfb" stroke-width="0.5"/>
+<rect x="228" y="300" width="22" height="10" fill="#256abf" stroke="#fcfcfb" stroke-width="0.5"/>
+<rect x="250" y="300" width="22" height="10" fill="#1c5cab" stroke="#fcfcfb" stroke-width="0.5"/>
+<rect x="272" y="300" width="22" height="10" fill="#0d366b" stroke="#fcfcfb" stroke-width="0.5"/>
+<text x="300.0" y="309.0" font-size="10" fill="#898781" text-anchor="start" font-weight="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">≥20.0 Gbps</text>
+<text x="538.0" y="318.0" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">tick（秒）</text>
+</svg>

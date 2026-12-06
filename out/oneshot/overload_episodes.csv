@@ -1,0 +1,6 @@
+link,start_tick,end_tick,peak_tick,hot_ticks,cause,peak_excess_gbps,volume_gb,blackhole_volume_gb,top_contributor,top_contributor_volume_gb,top_contributor_share_pct
+L1,12,16,12,5,fault-blackhole,18.853,94.266,94.266,I1:I1-P-E1C3,60.411,64.1
+L2,15,19,17,5,fault-blackhole,11.787,39.816,39.816,I3:I3-P-E1C3,39.816,100.0
+L5,24,41,30,18,capacity-overload,19.613,231.456,0.0,I2:I2-P-E2C2,117.375,50.7
+L6,24,41,30,18,capacity-overload,7.387,83.544,0.0,I1:I1-P-E2D,76.663,91.8
+L3,27,38,30,12,capacity-overload,4.613,46.405,0.0,I2:I2-P-E2C2,41.242,88.9

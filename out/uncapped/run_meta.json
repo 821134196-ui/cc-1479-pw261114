@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "policy": "uncapped",
+    "seed": 1479,
+    "ticks": 56,
+    "dt_seconds": 1.0,
+    "scenario": "两相关故障 + 需求高峰 同场回放（seed=1479）"
+  },
+  "stats": {
+    "batches_sent": 21,
+    "acks_ok": 21,
+    "acks_nack": 0,
+    "retries": 1,
+    "timeouts_giveup": 0,
+    "capped_batches": 0,
+    "cap_bind_batches": 0,
+    "floor_batches": 0,
+    "min_alpha": 1.0,
+    "target_recomputes": 16
+  }
+}
